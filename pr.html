@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>홍보센터 | (주)리파인티엠 REFINE TM</title>
+  <meta name="description" content="(주)리파인티엠의 공지사항, 새소식 및 온라인 기술상담·문의 페이지입니다." />
+  <link rel="icon" type="image/png" href="images/logo_symbol.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a href="index.html" class="brand-logo" aria-label="(주)리파인티엠 홈으로 이동">
+        <img src="images/logo_header.png" alt="REFINE TM 리파인티엠" />
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <ul class="lnb">
+          <li class="lnb-item has-sub">
+            <a href="about.html" class="lnb-link">회사소개</a>
+            <ul class="sub-menu">
+              <li><a href="about.html#overview">회사개요</a></li>
+              <li><a href="about.html#greeting">CEO 인사말</a></li>
+              <li><a href="about.html#history">주요연혁</a></li>
+              <li><a href="about.html#organization">조직도</a></li>
+              <li><a href="about.html#location">찾아오시는 길</a></li>
+            </ul>
+          </li>
+          <li class="lnb-item has-sub">
+            <a href="business.html" class="lnb-link">사업분야</a>
+            <ul class="sub-menu">
+              <li><a href="business.html#remodeling">리모델링 사업컨설팅</a></li>
+              <li><a href="business.html#engineering">수직증축·지하주차장 기술자문</a></li>
+              <li><a href="business.html#urban">건축·도시정비 엔지니어링</a></li>
+              <li><a href="business.html#green">그린리모델링 사업</a></li>
+            </ul>
+          </li>
+          <li class="lnb-item">
+            <a href="philosophy.html" class="lnb-link">경영이념</a>
+          </li>
+          <li class="lnb-item has-sub is-current">
+            <a href="pr.html" class="lnb-link">홍보센터</a>
+            <ul class="sub-menu">
+              <li><a href="pr.html#notice">공지사항</a></li>
+              <li><a href="pr.html#inquiry">온라인 문의</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="utility-nav">
+        <a href="index.html">HOME</a>
+        <span class="divider">|</span>
+        <a href="about.html#location">CONTACT US</a>
+        <span class="divider">|</span>
+        <a href="pr.html#inquiry">INQUIRY</a>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-dropdown-cover" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <aside class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <img src="images/logo_header.png" alt="REFINE TM 리파인티엠" />
+      <button type="button" class="mobile-close-btn" aria-label="메뉴 닫기">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li>
+        <a href="about.html" class="mobile-parent">회사소개</a>
+        <div class="mobile-children">
+          <a href="about.html#overview">회사개요</a>
+          <a href="about.html#greeting">CEO 인사말</a>
+          <a href="about.html#history">주요연혁</a>
+          <a href="about.html#organization">조직도</a>
+          <a href="about.html#location">찾아오시는 길</a>
+        </div>
+      </li>
+      <li>
+        <a href="business.html" class="mobile-parent">사업분야</a>
+        <div class="mobile-children">
+          <a href="business.html#remodeling">리모델링 사업컨설팅</a>
+          <a href="business.html#engineering">수직증축·지하주차장 기술자문</a>
+          <a href="business.html#urban">건축·도시정비 엔지니어링</a>
+          <a href="business.html#green">그린리모델링 사업</a>
+        </div>
+      </li>
+      <li><a href="philosophy.html" class="mobile-parent">경영이념</a></li>
+      <li>
+        <a href="pr.html" class="mobile-parent">홍보센터</a>
+        <div class="mobile-children">
+          <a href="pr.html#notice">공지사항</a>
+          <a href="pr.html#inquiry">온라인 문의</a>
+        </div>
+      </li>
+    </ul>
+  </aside>
+  <div class="mobile-backdrop"></div>
+
+  <!-- ================= SUB HERO ================= -->
+  <section class="sub-hero" style="background-image: url('images/hero_02.jpg');">
+    <div class="sub-hero-overlay"></div>
+    <div class="container sub-hero-content">
+      <span class="sub-hero-eng">PR &amp; CUSTOMER CENTER</span>
+      <h1>홍보센터</h1>
+      <p>리파인티엠의 주요 소식과 기술상담 창구를 안내해 드립니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= BREADCRUMB & SUB-TAB BAR ================= -->
+  <nav class="location-bar" aria-label="홍보센터 네비게이션">
+    <div class="container location-inner">
+      <a href="index.html" class="loc-home" aria-label="홈으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path>
+        </svg>
+      </a>
+      <span class="loc-category">홍보센터</span>
+      <ul class="loc-tabs" data-tab-group="pr">
+        <li><a href="#notice" class="loc-tab is-active" data-tab="notice">공지사항</a></li>
+        <li><a href="#inquiry" class="loc-tab" data-tab="inquiry">온라인 문의</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= PR CONTENT ================= -->
+  <main class="sub-main container">
+    <!-- 1. 공지사항 (kyungseok.com 4-column board style) -->
+    <section id="notice" class="tab-panel is-active" data-panel="notice">
+      <div class="sub-page-title">
+        <span class="title-rule"></span>
+        <h2>공지사항</h2>
+        <p>(주)리파인티엠의 새로운 소식과 공지사항을 전해드립니다.</p>
+      </div>
+
+      <div class="portfolio-toolbar">
+        <p class="portfolio-count">전체 게시물 <strong id="noticeTotalCount">4</strong>건</p>
+        <div class="board-search">
+          <label for="noticeSearchInput" class="sr-only">공지사항 검색</label>
+          <input type="search" id="noticeSearchInput" placeholder="제목 또는 내용 검색" />
+          <button type="button" id="noticeSearchBtn" class="btn-search">검색</button>
+        </div>
+      </div>
+
+      <div class="board-table-wrap">
+        <table class="board-table">
+          <caption>공지사항 목록</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="col-no">NO</th>
+              <th scope="col" class="col-title">제 목</th>
+              <th scope="col" class="col-date">작성일</th>
+              <th scope="col" class="col-author">작성자</th>
+            </tr>
+          </thead>
+          <tbody id="noticeTableBody">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2. 온라인 문의 -->
+    <section id="inquiry" class="tab-panel" data-panel="inquiry">
+      <div class="sub-page-title">
+        <span class="title-rule"></span>
+        <h2>온라인 문의</h2>
+        <p>리모델링 사업기획, 수직증축·지하주차장 기술검토 등 궁금하신 사항을 남겨주시면 신속히 답변드리겠습니다.</p>
+      </div>
+
+      <form class="inquiry-form" id="inquiryForm">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="inqName">성함 / 담당자명 <span class="req">*</span></label>
+            <input type="text" id="inqName" name="name" required placeholder="홍길동" />
+          </div>
+          <div class="form-field">
+            <label for="inqOrg">소속 (조합·기업·기관명)</label>
+            <input type="text" id="inqOrg" name="org" placeholder="○○아파트 리모델링 조합 / ○○건설" />
+          </div>
+          <div class="form-field">
+            <label for="inqPhone">연락처 <span class="req">*</span></label>
+            <input type="tel" id="inqPhone" name="phone" required placeholder="010-0000-0000" />
+          </div>
+          <div class="form-field">
+            <label for="inqCategory">문의 분야</label>
+            <select id="inqCategory" name="category">
+              <option value="리모델링 사업컨설팅">리모델링 사업컨설팅</option>
+              <option value="수직증축·지하주차장 기술자문">수직증축·지하주차장 기술자문</option>
+              <option value="건축·도시정비 엔지니어링">건축·도시정비 엔지니어링</option>
+              <option value="그린리모델링 사업">그린리모델링 사업</option>
+              <option value="기타 일반문의">기타 일반문의</option>
+            </select>
+          </div>
+          <div class="form-field full-width">
+            <label for="inqSubject">제목 <span class="req">*</span></label>
+            <input type="text" id="inqSubject" name="subject" required placeholder="문의 제목을 입력해 주세요." />
+          </div>
+          <div class="form-field full-width">
+            <label for="inqMessage">문의 내용 <span class="req">*</span></label>
+            <textarea id="inqMessage" name="message" rows="6" required placeholder="단지 규모, 위치, 검토 희망 분야 등을 함께 적어주시면 보다 정확한 상담이 가능합니다."></textarea>
+          </div>
+        </div>
+        <div class="form-submit-row">
+          <button type="submit" class="btn btn-primary">문의 접수하기</button>
+        </div>
+        <div class="form-feedback" id="inquiryFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Notice Detail Modal -->
+  <div class="modal-backdrop" id="noticeModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="noticeModalTitle">
+    <div class="modal-dialog modal-narrow">
+      <button type="button" class="modal-close" id="closeNoticeModal" aria-label="팝업 닫기">&times;</button>
+      <div class="notice-modal-content">
+        <span class="badge-tag">NOTICE</span>
+        <h3 id="noticeModalTitle">공지 제목</h3>
+        <p class="notice-modal-meta" id="noticeModalMeta"></p>
+        <div class="notice-modal-body" id="noticeModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="images/logo_footer.png" alt="REFINE TM 리파인티엠" />
+      </div>
+      <div class="footer-info">
+        <address>
+          <span>주식회사 리파인티엠 (REFINE TM Co., Ltd.)</span>
+          <span class="pipe">|</span>
+          <span>서울특별시 강남구 테헤란로 000, 리파인타워 0층 (주소 입력 영역)</span>
+          <span class="pipe">|</span>
+          <span>TEL : 02-0000-0000</span>
+          <span class="pipe">|</span>
+          <span>FAX : 02-0000-0001</span>
+        </address>
+        <p class="copyright">COPYRIGHT &copy; REFINE TM CO., LTD. ALL RIGHTS RESERVED.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="top-scroll-btn" id="topScrollBtn" aria-label="맨 위로 이동">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

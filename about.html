@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>회사소개 | (주)리파인티엠 REFINE TM</title>
+  <meta name="description" content="(주)리파인티엠 회사개요, CEO 인사말, 주요연혁, 조직도 및 찾아오시는 길을 안내합니다." />
+  <link rel="icon" type="image/png" href="images/logo_symbol.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a href="index.html" class="brand-logo" aria-label="(주)리파인티엠 홈으로 이동">
+        <img src="images/logo_header.png" alt="REFINE TM 리파인티엠" />
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <ul class="lnb">
+          <li class="lnb-item has-sub is-current">
+            <a href="about.html" class="lnb-link">회사소개</a>
+            <ul class="sub-menu">
+              <li><a href="about.html#overview">회사개요</a></li>
+              <li><a href="about.html#greeting">CEO 인사말</a></li>
+              <li><a href="about.html#history">주요연혁</a></li>
+              <li><a href="about.html#organization">조직도</a></li>
+              <li><a href="about.html#location">찾아오시는 길</a></li>
+            </ul>
+          </li>
+          <li class="lnb-item has-sub">
+            <a href="business.html" class="lnb-link">사업분야</a>
+            <ul class="sub-menu">
+              <li><a href="business.html#remodeling">리모델링 사업컨설팅</a></li>
+              <li><a href="business.html#engineering">수직증축·지하주차장 기술자문</a></li>
+              <li><a href="business.html#urban">건축·도시정비 엔지니어링</a></li>
+              <li><a href="business.html#green">그린리모델링 사업</a></li>
+            </ul>
+          </li>
+          <li class="lnb-item">
+            <a href="philosophy.html" class="lnb-link">경영이념</a>
+          </li>
+          <li class="lnb-item has-sub">
+            <a href="pr.html" class="lnb-link">홍보센터</a>
+            <ul class="sub-menu">
+              <li><a href="pr.html#notice">공지사항</a></li>
+              <li><a href="pr.html#inquiry">온라인 문의</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="utility-nav">
+        <a href="index.html">HOME</a>
+        <span class="divider">|</span>
+        <a href="about.html#location">CONTACT US</a>
+        <span class="divider">|</span>
+        <a href="pr.html#inquiry">INQUIRY</a>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-dropdown-cover" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <aside class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <img src="images/logo_header.png" alt="REFINE TM 리파인티엠" />
+      <button type="button" class="mobile-close-btn" aria-label="메뉴 닫기">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li>
+        <a href="about.html" class="mobile-parent">회사소개</a>
+        <div class="mobile-children">
+          <a href="about.html#overview">회사개요</a>
+          <a href="about.html#greeting">CEO 인사말</a>
+          <a href="about.html#history">주요연혁</a>
+          <a href="about.html#organization">조직도</a>
+          <a href="about.html#location">찾아오시는 길</a>
+        </div>
+      </li>
+      <li>
+        <a href="business.html" class="mobile-parent">사업분야</a>
+        <div class="mobile-children">
+          <a href="business.html#remodeling">리모델링 사업컨설팅</a>
+          <a href="business.html#engineering">수직증축·지하주차장 기술자문</a>
+          <a href="business.html#urban">건축·도시정비 엔지니어링</a>
+          <a href="business.html#green">그린리모델링 사업</a>
+        </div>
+      </li>
+      <li><a href="philosophy.html" class="mobile-parent">경영이념</a></li>
+      <li>
+        <a href="pr.html" class="mobile-parent">홍보센터</a>
+        <div class="mobile-children">
+          <a href="pr.html#notice">공지사항</a>
+          <a href="pr.html#inquiry">온라인 문의</a>
+        </div>
+      </li>
+    </ul>
+  </aside>
+  <div class="mobile-backdrop"></div>
+
+  <!-- ================= SUB HERO ================= -->
+  <section class="sub-hero" style="background-image: url('images/hero_02.jpg');">
+    <div class="sub-hero-overlay"></div>
+    <div class="container sub-hero-content">
+      <span class="sub-hero-eng">ABOUT REFINE TM</span>
+      <h1>회사소개</h1>
+      <p>정교한 기술력과 풍부한 현장 노하우로 건축·리모델링 컨설팅의 새로운 기준을 세웁니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= BREADCRUMB & SUB-TAB BAR (kyungseok.com style) ================= -->
+  <nav class="location-bar" aria-label="서브 메뉴 네비게이션">
+    <div class="container location-inner">
+      <a href="index.html" class="loc-home" aria-label="홈으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path>
+        </svg>
+      </a>
+      <span class="loc-category">회사소개</span>
+      <ul class="loc-tabs" data-tab-group="about">
+        <li><a href="#overview" class="loc-tab is-active" data-tab="overview">회사개요</a></li>
+        <li><a href="#greeting" class="loc-tab" data-tab="greeting">CEO 인사말</a></li>
+        <li><a href="#history" class="loc-tab" data-tab="history">주요연혁</a></li>
+        <li><a href="#organization" class="loc-tab" data-tab="organization">조직도</a></li>
+        <li><a href="#location" class="loc-tab" data-tab="location">찾아오시는 길</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= SUB CONTENT ================= -->
+  <main class="sub-main container">
+    <!-- 1. 회사개요 -->
+    <section id="overview" class="tab-panel is-active" data-panel="overview">
+      <div class="sub-page-title">
+        <span class="title-rule"></span>
+        <h2>회사개요</h2>
+        <p>리파인티엠은 기획부터 인허가, 구조·시공 엔지니어링까지 통합 기술 솔루션을 제공합니다.</p>
+      </div>
+
+      <div class="overview-intro-grid">
+        <div class="overview-visual">
+          <img src="images/hero_01.jpg" alt="리파인티엠 리모델링 및 건축 컨설팅 비주얼" />
+        </div>
+        <div class="overview-copy">
+          <span class="badge-tag">TECHNICAL MANAGEMENT &amp; CONSULTING</span>
+          <h3>도시와 주거 공간의 가치를 정교하게 다듬는<br /><strong>리모델링·엔지니어링 파트너</strong></h3>
+          <p>
+            <strong>주식회사 리파인티엠(REFINE TM)</strong>은 공동주택 및 일반건축물 리모델링 사업기획, 수직·수평증축 인허가 기술자문, 지하주차장 확대 엔지니어링 및 건설사업관리 분야에서 차별화된 전문성을 보유한 기술컨설팅 기업입니다.
+          </p>
+          <p>
+            대형 건설현장 및 기술영업 현장에서 축적한 깊이 있는 실무 경험을 바탕으로, 복잡한 사업 리스크를 사전에 진단하고 조합·발주처에 가장 합리적이고 안전한 기술 대안을 제시합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="corporate-table-wrap">
+        <table class="corporate-table">
+          <caption>(주)리파인티엠 기본 기업정보</caption>
+          <tbody>
+            <tr>
+              <th scope="row">회사명</th>
+              <td>주식회사 리파인티엠 (REFINE TM Co., Ltd.)</td>
+              <th scope="row">대표이사</th>
+              <td>이근우 (수정 가능)</td>
+            </tr>
+            <tr>
+              <th scope="row">주요사업</th>
+              <td colspan="3">공동주택 리모델링 기술컨설팅, 수직증축·지하주차장 확대 인허가 자문, 건축·도시정비 엔지니어링, 그린리모델링 자문</td>
+            </tr>
+            <tr>
+              <th scope="row">본사 소재지</th>
+              <td colspan="3">서울특별시 강남구 테헤란로 000, 리파인타워 0층 (실제 주소로 변경 가능)</td>
+            </tr>
+            <tr>
+              <th scope="row">대표전화 / 팩스</th>
+              <td>TEL : 02-0000-0000 / FAX : 02-0000-0001</td>
+              <th scope="row">이메일</th>
+              <td>contact@refinetm.co.kr</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2. CEO 인사말 -->
+    <section id="greeting" class="tab-panel" data-panel="greeting">
+      <div class="sub-page-title">
+        <span class="title-rule"></span>
+        <h2>CEO 인사말</h2>
+        <p>신뢰와 전문 기술력으로 고객의 성공적인 사업 완수를 함께하겠습니다.</p>
+      </div>
+
+      <div class="ceo-box">
+        <div class="ceo-brand-card">
+          <img src="images/logo_full.png" alt="REFINE TM 리파인티엠 로고" />
+          <p class="ceo-quote">“현장을 아는 정밀한 기술이<br />사업의 성패와 가치를 결정합니다.”</p>
+        </div>
+        <div class="ceo-message">
+          <h3>안녕하십니까.<br /><strong>주식회사 리파인티엠</strong> 홈페이지를 방문해 주신 여러분을 진심으로 환영합니다.</h3>
+          <p>
+            오늘날 도시와 주거 환경은 단순한 물리적 확장을 넘어 안전성, 쾌적성, 그리고 지속 가능한 자산 가치 향상을 동시에 요구받고 있습니다. 특히 공동주택 리모델링과 도시정비 사업은 고도의 구조·토목 엔지니어링 검토와 정교한 인허가 전략이 뒷받침되어야만 성공적으로 추진될 수 있습니다.
+          </p>
+          <p>
+            저희 리파인티엠은 수십 년간 축적된 건설 현장 실무와 기술컨설팅 역량을 결합하여 사업 초기 타당성 검토부터 안전진단 및 건축·구조 심의 대응, 지하주차장 확대 및 시공성(VE) 최적화에 이르기까지 전 과정의 기술 길잡이가 되고자 합니다.
+          </p>
+          <p>
+            ‘다듬고 정제하여 최고의 가치를 완성한다(Refine)’는 사명처럼, 언제나 투명하고 정직한 기술 자문으로 고객 여러분의 든든한 동반자가 될 것을 약속드립니다. 감사합니다.
+          </p>
+          <div class="ceo-sign">
+            <span>주식회사 리파인티엠 대표이사</span>
+            <strong>이 근 우</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 주요연혁 -->
+    <section id="history" class="tab-panel" data-panel="history">
+      <div class="sub-page-title">
+        <span class="title-rule"></span>
+        <h2>주요연혁</h2>
+        <p>리파인티엠이 걸어온 기술 혁신과 신뢰의 발자취입니다.</p>
+      </div>
+
+      <div class="history-timeline">
+        <div class="history-item">
+          <div class="history-period">현재 ~ 2024</div>
+          <div class="history-events">
+            <div class="event-row">
+              <span class="year">2026</span>
+              <p>친환경 그린리모델링 및 노후 공동주택 성능개선 통합 기술자문 서비스 확대</p>
+            </div>
+            <div class="event-row">
+              <span class="year">2025</span>
+              <p>수도권 주요 단지 지하주차장 확대 및 시공성·VE 기술검토 프로젝트 다수 수행</p>
+            </div>
+            <div class="event-row">
+              <span class="year">2024</span>
+              <p>도시정비·건축 엔지니어링 사업관리(PM/CM) 자문 부문 고도화</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="history-item">
+          <div class="history-period">2023 ~ 설립기</div>
+          <div class="history-events">
+            <div class="event-row">
+              <span class="year">2023</span>
+              <p>공동주택 수직·별동증축 리모델링 안전성 검토 및 인허가 컨설팅 실적 축적</p>
+            </div>
+            <div class="event-row">
+              <span class="year">설립</span>
+              <p>주식회사 리파인티엠(REFINE TM) 법인 설립 및 리모델링 전문 기술컨설팅 사업 개시</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 조직도 -->
+    <section id="organization" class="tab-panel" data-panel="organization">
+      <div class="sub-page-title">
+        <span class="title-rule"></span>
+        <h2>조직도</h2>
+        <p>분야별 전문 엔지니어와 컨설턴트가 유기적으로 협업하는 기술 중심 조직입니다.</p>
+      </div>
+
+      <div class="org-chart">
+        <div class="org-top-node">
+          <span>CEO</span>
+          <strong>대표이사</strong>
+        </div>
+        <div class="org-advisor-row">
+          <div class="org-sub-badge">기술자문위원회 (구조·토질·건축설비)</div>
+        </div>
+        <div class="org-branches">
+          <div class="org-dept">
+            <h4>사업기획본부</h4>
+            <ul>
+              <li>리모델링 타당성 검토팀</li>
+              <li>조합·발주처 사업기획팀</li>
+              <li>공사비·사업성 분석팀</li>
+            </ul>
+          </div>
+          <div class="org-dept">
+            <h4>기술엔지니어링본부</h4>
+            <ul>
+              <li>수직·수평증축 구조기술팀</li>
+              <li>지하주차장·토질기초팀</li>
+              <li>설계 VE 및 시공성검토팀</li>
+            </ul>
+          </div>
+          <div class="org-dept">
+            <h4>인허가·그린사업본부</h4>
+            <ul>
+              <li>인허가·안전진단 대응팀</li>
+              <li>그린리모델링 기술팀</li>
+              <li>품질·안전관리 자문팀</li>
+            </ul>
+          </div>
+          <div class="org-dept">
+            <h4>경영지원실</h4>
+            <ul>
+              <li>기획·총무·인사관리</li>
+              <li>재무·회계·계약관리</li>
+              <li>대외홍보 및 고객지원</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 찾아오시는 길 -->
+    <section id="location" class="tab-panel" data-panel="location">
+      <div class="sub-page-title">
+        <span class="title-rule"></span>
+        <h2>찾아오시는 길</h2>
+        <p>주식회사 리파인티엠 본사 위치 및 교통편 안내입니다.</p>
+      </div>
+
+      <div class="location-card">
+        <div class="map-visual" role="img" aria-label="리파인티엠 본사 약도 영역">
+          <div class="map-grid-bg"></div>
+          <div class="map-pin-box">
+            <img src="images/logo_symbol.png" alt="" />
+            <div>
+              <strong>(주)리파인티엠 본사</strong>
+              <span>서울특별시 강남구 테헤란로 000 (카카오맵·네이버지도 연동 가능 영역)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="location-info-grid">
+          <div class="loc-detail-item">
+            <h4>주소 안내</h4>
+            <p>서울특별시 강남구 테헤란로 000, 리파인타워 0층 (실제 사무실 주소로 수정해 주세요)</p>
+          </div>
+          <div class="loc-detail-item">
+            <h4>연락처</h4>
+            <p>대표전화 : 02-0000-0000 &nbsp;|&nbsp; 팩스 : 02-0000-0001 &nbsp;|&nbsp; 이메일 : contact@refinetm.co.kr</p>
+          </div>
+          <div class="loc-detail-item">
+            <h4>대중교통 이용 시</h4>
+            <p>지하철 2호선 역삼역 / 선릉역 도보 5분 거리 (건물 내 방문객 주차 지원)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="images/logo_footer.png" alt="REFINE TM 리파인티엠" />
+      </div>
+      <div class="footer-info">
+        <address>
+          <span>주식회사 리파인티엠 (REFINE TM Co., Ltd.)</span>
+          <span class="pipe">|</span>
+          <span>서울특별시 강남구 테헤란로 000, 리파인타워 0층 (주소 입력 영역)</span>
+          <span class="pipe">|</span>
+          <span>TEL : 02-0000-0000</span>
+          <span class="pipe">|</span>
+          <span>FAX : 02-0000-0001</span>
+        </address>
+        <p class="copyright">COPYRIGHT &copy; REFINE TM CO., LTD. ALL RIGHTS RESERVED.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="top-scroll-btn" id="topScrollBtn" aria-label="맨 위로 이동">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
