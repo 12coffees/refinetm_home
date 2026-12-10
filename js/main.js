@@ -179,36 +179,36 @@
      5. Business Page Category Switcher, Search & Lightbox Modal
      ------------------------------------------------------------------------ */
   const bizCategories = {
-    remodeling: {
-      title: '리모델링 사업컨설팅',
-      subtitle: '공동주택 및 일반건축물의 리모델링 사업 초기 기획부터 인허가·준공까지 전 과정을 체계적으로 자문합니다.',
-      tag: 'REMODELING CONSULTING',
-      heading: '합리적인 사업기획과 리스크 사전 진단',
-      desc: '단지 여건 분석, 평면 확장성 및 개략 공사비 산출, 시공사 선정 기술자문까지 조합과 발주처의 의사결정을 정확하게 지원합니다.',
+    tm: {
+      title: '기술사업관리',
+      subtitle: '리모델링·건축 프로젝트의 초기 기획부터 인허가, 설계·시공 단계까지 전문적인 기술사업관리(TM/PM)를 수행합니다.',
+      tag: 'TECHNICAL PROJECT MANAGEMENT',
+      heading: '전 생애주기 통합 기술관리와 리스크 사전 차단',
+      desc: '사업 타당성 검토, 인허가·심의 기술대응, 설계·시공사 간 기술 인터페이스 조정까지 발주처의 성공적인 사업 완수를 지원합니다.',
       banner: 'images/hero_01.jpg'
     },
-    engineering: {
-      title: '수직증축·지하주차장 기술자문',
-      subtitle: '고난도 구조 안전성 검토, 안전진단 대응 및 지하주차장 확대 시공성 엔지니어링을 수행합니다.',
-      tag: 'STRUCTURAL & UNDERGROUND ENGINEERING',
-      heading: '안전성과 주거 편의를 동시에 높이는 핵심 기술력',
-      desc: '수직·별동증축 인허가 전문기관 안전성 검토 대응 및 기존 기초 보강·지하 굴토 공법 최적화를 통해 안전하고 경제적인 증축을 실현합니다.',
+    planning: {
+      title: '공사계획수립',
+      subtitle: '현장 여건과 구조적 특성을 면밀히 분석하여 최적의 공법 선정과 합리적인 공정·시공계획을 수립합니다.',
+      tag: 'CONSTRUCTION PLANNING & SCHEDULING',
+      heading: '현장을 아는 정밀한 공정 설계와 시공성 확보',
+      desc: '단계별 공정계획, 지하 굴토 및 가시설 시공계획, 장비·동선 최적화 검토를 통해 안전하고 지연 없는 현장 수행 기반을 마련합니다.',
       banner: 'images/hero_02.jpg'
     },
-    urban: {
-      title: '건축·도시정비 엔지니어링',
-      subtitle: '도시환경정비 및 건축 프로젝트의 설계 VE, 공사비 적정성 분석, 기술 사업관리(CM/PM)를 지원합니다.',
-      tag: 'URBAN & ARCHITECTURAL MANAGEMENT',
-      heading: '체계적인 설계 VE와 사업비 최적화 관리',
-      desc: '설계 도서 정합성 검토와 공정·원가 리스크 관리를 통해 건축 품질을 높이고 사업 지연을 예방합니다.',
+    ve: {
+      title: '공사비 절감(VE)',
+      subtitle: '설계 가치공학(Value Engineering)과 물량·내역 적정성 검증을 통해 불필요한 원가를 절감하고 사업성을 극대화합니다.',
+      tag: 'VALUE ENGINEERING & COST OPTIMIZATION',
+      heading: '품질은 높이고 불필요한 공사비는 줄이는 합리적 VE',
+      desc: '구조·건축·설비 공종별 대안공법 발굴, 도서 정합성 검토 및 단가·내역 적정성 분석으로 발주처와 조합의 사업비를 실질적으로 절감합니다.',
       banner: 'images/company_bg.jpg'
     },
-    green: {
-      title: '그린리모델링 사업',
-      subtitle: '노후 건축물의 에너지 성능 개선과 탄소 저감을 위한 친환경 그린리모델링 기술 솔루션을 제시합니다.',
-      tag: 'GREEN REMODELING SOLUTION',
-      heading: '에너지 효율 향상과 쾌적한 미래형 녹색건축',
-      desc: '고성능 단열·창호 시스템, 고효율 설비 교체 및 녹색건축 인증 자문을 통해 운영 에너지 비용을 절감하고 건물 수명을 연장합니다.',
+    bim: {
+      title: 'BIM · 3D 스캐닝 검증',
+      subtitle: '고정밀 3D 레이저 스캐닝과 BIM 모델링을 결합하여 기존 구조물 현황을 정밀 계측하고 설계·시공 간섭을 사전 검증합니다.',
+      tag: 'BIM & 3D LASER SCANNING VERIFICATION',
+      heading: '디지털 트윈 기반 정밀 계측 및 무오류 시공 검증',
+      desc: '포인트 클라우드(Point Cloud) 역설계, 기존 골조 변위·수직도 분석 및 공종 간 간섭 체크(Clash Detection)로 현장 재시공 리스크를 제거합니다.',
       banner: 'images/hero_03.jpg'
     }
   };
@@ -216,83 +216,83 @@
   const sampleProjects = [
     {
       id: 1,
-      category: 'remodeling',
-      title: '수도권 A단지 공동주택 리모델링 사업기획 자문',
+      category: 'tm',
+      title: '수도권 A단지 공동주택 리모델링 기술사업관리(TM)',
       location: '서울특별시 강동구',
       period: '2025.06',
-      scope: '세대수 증가형 리모델링 타당성 및 사업기획 컨설팅',
+      scope: '사업 타당성 검토, 인허가 심의 대응 및 설계·시공 통합 기술관리',
       image: 'images/hero_01.jpg',
-      detail: '기존 중층 아파트 단지의 수평·별동증축 가능 범위 검토, 평면 대안 수립 및 개략 사업비 분석을 통해 초기 조합 설립과 사업 추진 로드맵을 수립한 컨설팅 사례입니다.'
+      detail: '공동주택 리모델링 추진 전 단계에서 건축·구조 심의 기술대응, 시공사 제안서 기술 비교 및 주요 공정별 의사결정을 총괄 지원한 기술사업관리 사례입니다.'
     },
     {
       id: 2,
-      category: 'remodeling',
-      title: '분당·평촌권역 노후단지 리모델링 설계·시공성 검토',
-      location: '경기도 성남시 / 안양시',
+      category: 'tm',
+      title: '복합 업무·주거시설 대수선 프로젝트 기술사업관리',
+      location: '서울특별시 강남구',
       period: '2025.11',
-      scope: '설계안 기술검토 및 시공사 제안서 비교·분석 자문',
+      scope: '발주처 대행 설계관리, 시공사 기술 인터페이스 조정 및 품질자문',
       image: 'images/hero_03.jpg',
-      detail: '1기 신도시 공동주택 리모델링 추진 단지를 대상으로 대안설계 적정성, 마감 수준 및 특화 설계 시공성을 객관적으로 검증하여 조합 의사결정을 지원했습니다.'
+      detail: '도심 노후 복합건축물의 리뉴얼 및 대수선 사업에서 발주처 기술 대리인 역할을 수행하며 일정·품질·리스크를 통합 관리했습니다.'
     },
     {
       id: 3,
-      category: 'engineering',
-      title: '공동주택 수직증축 안전진단 및 구조안전성 기술자문',
-      location: '서울특별시 강남구',
+      category: 'planning',
+      title: '기존 단지 지하주차장 확대 굴토·가시설 공사계획수립',
+      location: '서울특별시 용산구',
       period: '2025.09',
-      scope: '1·2차 안전진단 및 전문기관 안전성 검토 기술대응',
+      scope: '지하 3층 확대 공법 선정, 가시설 및 언더피닝 시공계획 수립',
       image: 'images/hero_02.jpg',
-      detail: '기존 파일 기초 내력 평가, 수직증축 하중 전이 구조해석 검토 및 보강 공법 적정성 자문을 통해 인허가 심의 리스크를 해소한 엔지니어링 프로젝트입니다.'
+      detail: '인접 구조물 및 기존 주동 하부 간섭 조건을 반영하여 지반 안정성과 공기 단축을 동시에 달성하는 최적 굴토·시공계획을 수립했습니다.'
     },
     {
       id: 4,
-      category: 'engineering',
-      title: '기존 단지 지하주차장 직결·확대 굴토공법 최적화 자문',
-      location: '서울특별시 용산구',
+      category: 'planning',
+      title: '도심지 리모델링 현장 단계별 공정계획 및 시공성 검토',
+      location: '경기도 성남시',
       period: '2026.02',
-      scope: '지하 3층 확대 토질·기초 보강 및 가시설 VE 검토',
+      scope: '주공정(CP) 수립, 양중·반입 동선 계획 및 안전시공 시뮬레이션',
       image: 'images/hero_01.jpg',
-      detail: '주동 하부 언더피닝(Underpinning) 및 지하주차장 수직 확장 구간의 지반 안정성, 소음·진동 저감 공법 및 공기 단축 방안을 도출했습니다.'
+      detail: '협소한 도심지 대지 여건에서 철거·보강·신설 공종이 혼재되는 공사의 작업 동선과 공정 간섭을 사전에 해소한 공사계획수립 사례입니다.'
     },
     {
       id: 5,
-      category: 'urban',
-      title: '복합 업무·근린생활시설 대수선 및 기술사업관리(PM)',
-      location: '서울특별시 영등포구',
+      category: 've',
+      title: '공동주택 리모델링 구조·토목 공종 공사비 절감(VE)',
+      location: '경기도 안양시',
       period: '2025.04',
-      scope: '건축 대수선 설계 VE, 공사비 내역 검증 및 품질자문',
+      scope: '기초 보강 및 골조 대안공법 VE, 내역·물량 적정성 검증',
       image: 'images/company_bg.jpg',
-      detail: '도심 노후 업무시설의 외관 파사드 리뉴얼 및 설비 현대화 대수선 사업에서 공사비 적정성 검토와 공정 품질 관리를 수행했습니다.'
+      detail: '과설계 구간 구조 대안 검토와 가시설·토공 공법 최적화를 통해 구조 안전성을 유지하면서도 공사비를 획기적으로 절감한 VE 수행 사례입니다.'
     },
     {
       id: 6,
-      category: 'urban',
-      title: '도시환경정비 구역 건축심의 및 시공성 사전검토',
-      location: '경기도 수원시',
+      category: 've',
+      title: '대규모 건축 프로젝트 설계 VE 및 사업비 적정성 분석',
+      location: '서울특별시 영등포구',
       period: '2025.12',
-      scope: '건축·구조 도서 정합성 검토 및 시공계획 기술자문',
+      scope: '건축·기계·전기 공종 통합 VE 및 LCC(생애주기비용) 최적화',
       image: 'images/hero_02.jpg',
-      detail: '인접 대지 간섭 조건과 지하 굴착 안전관리 계획을 사전에 점검하여 착공 후 설계변경을 최소화한 도시정비 엔지니어링 사례입니다.'
+      detail: '실시설계 단계에서 공종별 마감·설비 사양과 내역 단가를 정밀 검토하여 초기 투자비 절감과 유지관리 효율 향상을 동시에 달성했습니다.'
     },
     {
       id: 7,
-      category: 'green',
-      title: '공공·교육시설 에너지 성능개선 그린리모델링 컨설팅',
-      location: '경기도 성남시',
+      category: 'bim',
+      title: '노후 공동주택 3D 레이저 스캐닝 현황 계측 및 역설계',
+      location: '서울특별시 송파구',
       period: '2026.01',
-      scope: '외피 단열 보강, 고효율 창호·공조설비 성능개선 자문',
+      scope: '고정밀 3D 스캐닝, 기존 골조 수직도·슬래브 레벨 오차 분석',
       image: 'images/hero_03.jpg',
-      detail: '에너지 시뮬레이션 분석을 기반으로 패시브·액티브 에너지 절감 요소를 최적 조합하여 냉난방 에너지 부하를 대폭 절감한 친환경 프로젝트입니다.'
+      detail: '준공 도면과 실제 현황 간 차이가 큰 노후 건축물을 3D 레이저 스캐닝으로 정밀 계측하고 BIM 역설계 모델을 구축하여 설계 정합성을 확보했습니다.'
     },
     {
       id: 8,
-      category: 'green',
-      title: '공동주택 친환경 외피·에너지 저감형 리모델링 기술검토',
-      location: '서울특별시 송파구',
+      category: 'bim',
+      title: 'BIM 기반 공종 간 간섭 체크(Clash Detection) 및 시공 검증',
+      location: '경기도 수원시',
       period: '2026.04',
-      scope: '친환경 건축물 인증 및 세대 단열·결로 방지 기술자문',
+      scope: '건축·구조·MEP 통합 BIM 검토 및 시공 오차 사전 검증',
       image: 'images/hero_01.jpg',
-      detail: '확장 발코니 구간의 열교 차단 디테일과 고기밀 로이복층유리 적용 기준을 수립하여 거주 쾌적성과 에너지 등급을 동시에 향상시켰습니다.'
+      detail: '증축 신설부와 기존 구조체 접합부 및 설비 배관 경로를 BIM으로 사전 시뮬레이션하여 현장 간섭과 재시공 손실을 선제적으로 차단했습니다.'
     }
   ];
 
@@ -300,7 +300,7 @@
   const bizTabsWrap = document.getElementById('bizCategoryTabs');
 
   if (portfolioGrid && bizTabsWrap) {
-    let activeBiz = 'remodeling';
+    let activeBiz = 'tm';
     let searchKeyword = '';
 
     const titleEl = document.getElementById('bizMainTitle');
@@ -314,7 +314,7 @@
     const searchBtn = document.getElementById('bizSearchBtn');
 
     function renderBusinessView() {
-      const catInfo = bizCategories[activeBiz] || bizCategories.remodeling;
+      const catInfo = bizCategories[activeBiz] || bizCategories.tm;
       if (titleEl) titleEl.textContent = catInfo.title;
       if (subEl) subEl.textContent = catInfo.subtitle;
       if (bannerEl) bannerEl.style.backgroundImage = "url('" + catInfo.banner + "')";
