@@ -183,32 +183,34 @@
       title: '전체 사업분야 · 수행실적',
       subtitle: '2023년 3월 법인 설립 이후 (주)리파인티엠이 수행 완료·진행 중인 공동주택 리모델링 프로젝트 9건입니다.',
       tag: 'REMODELING TECHNOLOGY MANAGEMENT',
-      heading: '조합원의 권익을 최우선으로 하는 4대 리모델링 기술솔루션',
-      desc: '기술사업관리(TM), 공사계획수립·공법검토, 공사비 검증·협상, 수직증축·인허가 기술관리를 통해 사업 초기부터 착공·준공까지 리스크를 선제적으로 해소합니다.',
+      heading: '조합원의 권익을 최우선으로 하는 5대 리모델링 기술솔루션',
+      desc: '기술사업관리(TM), 공사계획수립·공법검토, 공사비 검증·협상과 BIM 물량산출, 3D 스캐닝 현장조사를 통해 사업 초기부터 착공·준공까지 리스크를 선제적으로 해소합니다.',
       banner: 'images/hero_01.jpg',
-      scopeTitle: '주요 업무 분야',
+      hasPortfolio: true,
+      scopeTitle: '주요 사업 영역',
       scopes: [
-        '발주자(조합) 대리 리모델링 기술사업관리(TM) 대행 및 자문',
-        '단지에 맞는 최적 공법 제안 및 빈틈없는 공사계획서 작성',
+        '발주자(조합) 대리 리모델링 기술사업관리(TM) 및 수직·수평증축 인허가 관리',
+        '단지에 맞는 최적 공법 제안 및 빈틈없는 공사계획서 수립',
         '조합원을 위한 리모델링 공사비 검증 및 변경계약 협상 자문',
-        '수직증축 전문기관 안전성검토 및 인허가 기술적 부문 관리',
-        '리모델링 설계 적정성 검토 및 도면·현장 간극 사전 해소'
+        'BIM 모델링 기반 공종별 정밀 물량산출 및 설계변경 내역 검증',
+        '고정밀 3D 스캐닝 현장조사 기반 기존 구조물 실측 및 도면 정합성 확인'
       ]
     },
     tm: {
       title: '기술사업관리(TM)',
-      subtitle: '발주자(조합)를 대신하여 기획·설계부터 이주·착공·시공까지 리모델링 기술 전반을 대행 또는 자문합니다.',
-      tag: 'TECHNICAL MANAGEMENT FOR REMODELING',
-      heading: '조합원 이익을 최우선으로 대변하는 독립 기술 파트너',
-      desc: '설계자·시공자와 독립된 위치에서 정확한 기술 정보를 분석·전달하여 조합이 사업 초기부터 타당한 사업비와 일정으로 의사결정하도록 지원합니다.',
+      subtitle: '발주자(조합)를 대신하여 기획·인허가·안전성검토부터 이주·착공·시공까지 리모델링 기술 전반을 대행 또는 자문합니다.',
+      tag: 'TECHNICAL MANAGEMENT & PERMITTING',
+      heading: '수직증축·인허가부터 착공까지 책임지는 독립 기술 파트너',
+      desc: '설계자·시공자와 독립된 위치에서 기존 준공도면 검토, 서울시 사전자문·건축심의·전문기관 1·2차 안전성검토 대응, 기존 파일 성능확인 및 전 과정 기술 의사결정을 지원합니다.',
       banner: 'images/hero_01.jpg',
+      hasPortfolio: true,
       scopeTitle: '기술사업관리(TM) 핵심 수행 업무',
       scopes: [
-        '사업 초기 기존 준공도면(건축·구조·토목) 정밀 검토 및 사업 기획',
-        '설계도서 완성도 및 시공 적정성 검토·보완 협의',
-        '단지 여건에 맞는 공법 적정성 검토 및 시행착오 사전 차단',
-        '시공사 선정·이주·착공 등 단계별 기술 의사결정 및 공정관리',
-        '유관 부서 기술검토 의견 회신 및 실시간 기술 리포트 제공'
+        '사업 초기 기존 준공도면(건축·구조·토목) 정밀 검토 및 설계 적정성 확인',
+        '수직·수평증축 인허가, 서울시 사전자문·건축심의 및 전문기관 1·2차 안전성검토 대응',
+        '기존 파일 정재하시험 특허(제10-2355940호) 기반 사전 성능확인 기술지원',
+        '시공사 선정·이주·착공 등 단계별 공법 적정성 검토 및 공정관리',
+        '유관 부서 기술검토 의견 회신 및 조합 의사결정을 위한 실시간 기술 자문'
       ]
     },
     planning: {
@@ -218,6 +220,7 @@
       heading: '설계도면과 현장의 간극을 줄이는 실전 시공계획',
       desc: '지하주차장 뜬구조, 흙막이 공법, 고난도 일체구조 및 암반지형 검토를 통해 착공 이후 공법 변경과 공기 지연을 사전에 예방합니다.',
       banner: 'images/proj_banpo.jpg',
+      hasPortfolio: true,
       scopeTitle: '공사계획수립 · 공법검토 핵심 수행 업무',
       scopes: [
         '공사 전반의 시공계획서 작성 및 공정 적정성 검토',
@@ -234,6 +237,7 @@
       heading: '객관적 데이터와 실무 경험으로 이끄는 합리적 공사비',
       desc: '기존 건물의 상태·구조·공법을 반영한 예산 수립부터 설계변경·물가변동 반영 적정성 검토까지 투명하고 정밀한 공사비 검증을 수행합니다.',
       banner: 'images/company_bg.jpg',
+      hasPortfolio: true,
       scopeTitle: '공사비 검증 · 협상 핵심 수행 업무',
       scopes: [
         '공사 범위·계약 조건 분석 및 설계도면 정밀 검토',
@@ -243,20 +247,38 @@
         '보유 실적 데이터와 최근 계약비율을 종합한 간접비 적정 검증'
       ]
     },
-    vertical: {
-      title: '수직증축 · 인허가 기술관리',
-      subtitle: '국내 최초 파일기초 2차 안전성검토 통과 경험과 특허 기술로 수직증축·인허가 관문을 지원합니다.',
-      tag: 'VERTICAL EXTENSION & PERMIT MANAGEMENT',
-      heading: '특허 기반 파일 성능확인과 체계적인 인허가 대응',
-      desc: '1차 안전진단 단계의 기존 파일 성능 사전 확인부터 관할구청 사전자문, 서울시 도시건축공동위원회, 건축심의, 전문기관 1·2차 안전성검토까지 전 과정을 관리합니다.',
-      banner: 'images/proj_maehwa.jpg',
-      scopeTitle: '수직증축 · 인허가 기술관리 핵심 수행 업무',
+    bim: {
+      title: 'BIM 물량산출',
+      subtitle: '3D BIM 모델링을 기반으로 건축·구조·설비 공종의 정밀 물량을 산출하고 내역 정합성을 검증합니다.',
+      tag: 'BIM QUANTITY TAKE-OFF & VERIFICATION',
+      heading: '3D 모델 기반 정밀 물량산출과 객관적인 내역 검증',
+      desc: '수량 누락이나 과다 계상을 방지하기 위해 설계도서를 3D BIM으로 구축하여 공종별 정밀 물량을 산출하고, 설계변경 및 VE 검토 시 객관적인 물량 증감 근거를 제공합니다.',
+      banner: 'images/hero_03.jpg',
+      hasPortfolio: false,
+      scopeTitle: 'BIM 물량산출 핵심 수행 업무',
       scopes: [
-        '기존 파일 정재하시험 특허(제10-2355940호) 기반 사전 성능 확인',
-        '시공된 파일 규격·지반 조건에 따른 적정 수직증축 층수 검토',
-        '서울시 리모델링 운용기준(통경축·건축선·일조권 등) 사전자문 대응',
-        '설계사 등 유관 주체 협의를 통한 건축심의·인허가 일정 관리',
-        '전문기관 1·2차 안전성검토 기술지원 및 예상 민원 예측·대응'
+        '건축·구조·토목·MEP 3D BIM 모델 구축 및 공종별 정밀 물량산출',
+        '도면과 내역서 간 수량 정합성 교차 검증 및 오차 항목 도출',
+        '설계변경·VE 대안 공법 적용에 따른 공종별 물량 증감 비교 분석',
+        '증축 신설부와 기존 구조체 접합 구간 간섭(Clash) 사전 검토',
+        '공사비 검증·협상 단계에서 활용 가능한 객관적 수량 근거 자료 작성'
+      ]
+    },
+    scanning: {
+      title: '3D 스캐닝 현장조사',
+      subtitle: '고정밀 3D 레이저 스캐닝으로 기존 공동주택의 골조·지하공간 현황을 실측하여 현장 오차를 파악합니다.',
+      tag: '3D LASER SCANNING & FIELD SURVEY',
+      heading: '포인트 클라우드 기반 정밀 실측과 도면·현장 간극 해소',
+      desc: '준공 후 장기간 경과된 노후 아파트의 실제 수직도·슬래브 레벨·보/기둥·지하주차장 현황을 3D 스캐닝으로 취득하여 설계도면과 실제 현장 간의 오차를 사전에 규명합니다.',
+      banner: 'images/hero_02.jpg',
+      hasPortfolio: false,
+      scopeTitle: '3D 스캐닝 현장조사 핵심 수행 업무',
+      scopes: [
+        '고정밀 3D 레이저 스캐닝을 통한 기존 세대·코어·지하주차장 현황 실측',
+        '취득 포인트 클라우드(Point Cloud) 기반 현황 도면·역설계 데이터화',
+        '기존 골조 수직도, 슬래브 처짐 및 기둥·벽체 위치 오차 분석',
+        '준공도면과 실제 시공 상태 비교를 통한 설계·시공 리스크 사전 파악',
+        '공사계획 수립 및 지하주차장·뜬구조 공법 검토를 위한 기초 실측 자료 제공'
       ]
     }
   };
@@ -306,8 +328,8 @@
     },
     {
       id: 2,
-      primaryLabel: '수직증축 · 기술사업관리',
-      categories: ['tm', 'vertical', 'planning'],
+      primaryLabel: '기술사업관리(TM) · 수직증축',
+      categories: ['tm', 'planning'],
       status: '행위허가 완료 · TM 수행 중',
       statusClass: 'is-active',
       title: '서울 강남구 대치 현대1차',
@@ -395,8 +417,8 @@
     },
     {
       id: 5,
-      primaryLabel: '수직증축 · 인허가',
-      categories: ['vertical', 'planning'],
+      primaryLabel: '기술사업관리(TM) · 수직증축 인허가',
+      categories: ['tm', 'planning'],
       status: '건축심의 준비 중',
       statusClass: 'is-active',
       title: '성남 분당 매화마을 2단지',
@@ -494,8 +516,8 @@
     },
     {
       id: 9,
-      primaryLabel: '수직증축 · 기술사업관리',
-      categories: ['vertical', 'tm'],
+      primaryLabel: '기술사업관리(TM) · 수직증축',
+      categories: ['tm'],
       status: '사전자문 통과 · TM 수행 중',
       statusClass: 'is-active',
       title: '서울 강동구 고덕동 배재현대아파트',
@@ -533,6 +555,8 @@
     const descEl = document.getElementById('bizBannerDesc');
     const scopeTitleEl = document.getElementById('bizScopeHeading');
     const scopeListEl = document.getElementById('bizScopeList');
+    const toolbarEl = document.getElementById('portfolioToolbar');
+    const boardSearchEl = document.getElementById('bizBoardSearch');
     const countEl = document.getElementById('portfolioCount');
     const noteEl = document.getElementById('portfolioNote');
     const searchInput = document.getElementById('bizSearchInput');
@@ -554,16 +578,31 @@
           })
           .join('');
       }
+
+      bizTabsWrap.querySelectorAll('.loc-tab[data-biz]').forEach(function (tab) {
+        tab.classList.toggle('is-active', tab.getAttribute('data-biz') === activeBiz);
+      });
+
+      if (catInfo.hasPortfolio === false) {
+        if (toolbarEl) toolbarEl.hidden = false;
+        if (boardSearchEl) boardSearchEl.hidden = true;
+        if (countEl) countEl.textContent = '0';
+        if (noteEl) noteEl.textContent = '(추후 수행 실적이 업데이트될 예정입니다)';
+        portfolioGrid.innerHTML = '';
+        portfolioGrid.hidden = true;
+        return;
+      }
+
+      if (toolbarEl) toolbarEl.hidden = false;
+      if (boardSearchEl) boardSearchEl.hidden = false;
+      portfolioGrid.hidden = false;
+
       if (noteEl) {
         noteEl.textContent =
           activeBiz === 'all'
             ? '(2023.03 설립 이후 법인 수행 완료 및 진행 중 단지)'
             : '(해당 핵심 업무가 포함된 법인 수행 단지)';
       }
-
-      bizTabsWrap.querySelectorAll('.loc-tab[data-biz]').forEach(function (tab) {
-        tab.classList.toggle('is-active', tab.getAttribute('data-biz') === activeBiz);
-      });
 
       const filtered = projects.filter(function (item) {
         const inCat = activeBiz === 'all' || item.categories.indexOf(activeBiz) !== -1;
@@ -623,7 +662,8 @@
     }
 
     function syncBizHash() {
-      const hash = window.location.hash.replace('#', '').trim();
+      let hash = window.location.hash.replace('#', '').trim();
+      if (hash === 'vertical') hash = 'tm';
       if (hash && bizCategories[hash]) {
         activeBiz = hash;
       } else {
@@ -869,7 +909,7 @@
       date: '2026-12-10',
       author: '관리자',
       content:
-        '안녕하십니까. 주식회사 리파인티엠(REFINE TM)입니다.\n\n당사의 공동주택 리모델링 기술사업관리(TM), 공사계획수립·공법검토, 공사비 검증·협상, 수직증축·인허가 기술관리 역량과 실제 수행 실적, 리모델링 가이드를 보다 명확하게 전달하고자 공식 홈페이지를 개편하였습니다.\n\n[본사 소재지 안내]\n• 주소 : 서울특별시 강서구 마곡중앙로 59-21 에이스타워2 7층 719호\n• 대표전화 : 010-3899-3847\n\n방문 상담 시 사전에 연락 주시면 원활히 안내해 드리겠습니다. 감사합니다.'
+        '안녕하십니까. 주식회사 리파인티엠(REFINE TM)입니다.\n\n당사의 공동주택 리모델링 기술사업관리(TM), 공사계획수립·공법검토, 공사비 검증·협상, BIM 물량산출, 3D 스캐닝 현장조사 역량과 실제 수행 실적, 리모델링 가이드를 보다 명확하게 전달하고자 공식 홈페이지를 개편하였습니다.\n\n[본사 소재지 안내]\n• 주소 : 서울특별시 강서구 마곡중앙로 59-21 에이스타워2 7층 719호\n• 대표전화 : 010-3899-3847\n\n방문 상담 시 사전에 연락 주시면 원활히 안내해 드리겠습니다. 감사합니다.'
     },
     {
       no: 1,
