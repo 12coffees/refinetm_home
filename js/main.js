@@ -183,28 +183,28 @@
       title: '전체 사업분야 · 수행실적',
       subtitle: '2023년 3월 법인 설립 이후 (주)리파인티엠이 수행 완료·진행 중인 공동주택 리모델링 프로젝트 9건입니다.',
       tag: 'REMODELING TECHNOLOGY MANAGEMENT',
-      heading: '조합원의 권익을 최우선으로 하는 5대 리모델링 기술솔루션',
-      desc: '기술사업관리(TM), 공사계획수립·공법검토, 공사비 검증·협상과 BIM 물량산출, 3D 스캐닝 현장조사를 통해 사업 초기부터 착공·준공까지 리스크를 선제적으로 해소합니다.',
+      heading: '조합원의 권익을 최우선으로 하는 5대 주요 사업 분야',
+      desc: '리모델링 기술사업관리, 공사계획수립, 공사비 절감(VE)과 BIM 물량 산출, 3D 스캐닝 현황조사를 통해 사업 초기부터 착공·준공까지 리스크를 선제적으로 해소합니다.',
       banner: 'images/hero_01.jpg',
       hasPortfolio: true,
-      scopeTitle: '주요 사업 영역',
+      scopeTitle: '5대 주요 사업 분야',
       scopes: [
-        '발주자(조합) 대리 리모델링 기술사업관리(TM) 및 수직·수평증축 인허가 관리',
-        '단지에 맞는 최적 공법 제안 및 빈틈없는 공사계획서 수립',
-        '조합원을 위한 리모델링 공사비 검증 및 변경계약 협상 자문',
-        'BIM 모델링 기반 공종별 정밀 물량산출 및 설계변경 내역 검증',
-        '고정밀 3D 스캐닝 현장조사 기반 기존 구조물 실측 및 도면 정합성 확인'
+        '리모델링 기술사업관리 — 발주자(조합) 대리 기술관리 및 수직·수평증축 인허가 대응',
+        '리모델링 공사계획수립 — 단지에 맞는 최적 공법 제안 및 빈틈없는 시공계획서 수립',
+        '리모델링 공사비 절감(VE) — 가치공학(VE) 대안공법 검토 및 공사비 검증·협상 자문',
+        '리모델링 BIM 물량 산출 — 3D BIM 모델링 기반 공종별 정밀 물량 산출 및 내역 검증',
+        '리모델링 3D 스캐닝 현황조사 — 고정밀 3D 레이저 스캐닝 기반 기존 구조물 실측 조사'
       ]
     },
     tm: {
-      title: '기술사업관리(TM)',
+      title: '리모델링 기술사업관리',
       subtitle: '발주자(조합)를 대신하여 기획·인허가·안전성검토부터 이주·착공·시공까지 리모델링 기술 전반을 대행 또는 자문합니다.',
       tag: 'TECHNICAL MANAGEMENT & PERMITTING',
       heading: '수직증축·인허가부터 착공까지 책임지는 독립 기술 파트너',
       desc: '설계자·시공자와 독립된 위치에서 기존 준공도면 검토, 서울시 사전자문·건축심의·전문기관 1·2차 안전성검토 대응, 기존 파일 성능확인 및 전 과정 기술 의사결정을 지원합니다.',
       banner: 'images/hero_01.jpg',
       hasPortfolio: true,
-      scopeTitle: '기술사업관리(TM) 핵심 수행 업무',
+      scopeTitle: '리모델링 기술사업관리 핵심 수행 업무',
       scopes: [
         '사업 초기 기존 준공도면(건축·구조·토목) 정밀 검토 및 설계 적정성 확인',
         '수직·수평증축 인허가, 서울시 사전자문·건축심의 및 전문기관 1·2차 안전성검토 대응',
@@ -214,14 +214,14 @@
       ]
     },
     planning: {
-      title: '공사계획수립 · 공법검토',
+      title: '리모델링 공사계획수립',
       subtitle: '지하주차장 확대와 기존 구조물 안정성을 중심으로 현장 시공성이 확보된 공사계획서를 수립합니다.',
       tag: 'CONSTRUCTION PLANNING & METHOD REVIEW',
       heading: '설계도면과 현장의 간극을 줄이는 실전 시공계획',
       desc: '지하주차장 뜬구조, 흙막이 공법, 고난도 일체구조 및 암반지형 검토를 통해 착공 이후 공법 변경과 공기 지연을 사전에 예방합니다.',
       banner: 'images/proj_banpo.jpg',
       hasPortfolio: true,
-      scopeTitle: '공사계획수립 · 공법검토 핵심 수행 업무',
+      scopeTitle: '리모델링 공사계획수립 핵심 수행 업무',
       scopes: [
         '공사 전반의 시공계획서 작성 및 공정 적정성 검토',
         '공사 난이도가 높은 구간의 시공 순서(Sequence) 작성 및 공법 결정',
@@ -231,54 +231,54 @@
       ]
     },
     cost: {
-      title: '공사비 검증 · 협상',
-      subtitle: '도면·수량·Spec·계약단가 및 간접비 적정성을 객관적으로 검증하여 조합원의 분담금 부담을 낮춥니다.',
-      tag: 'COST VERIFICATION & NEGOTIATION',
-      heading: '객관적 데이터와 실무 경험으로 이끄는 합리적 공사비',
-      desc: '기존 건물의 상태·구조·공법을 반영한 예산 수립부터 설계변경·물가변동 반영 적정성 검토까지 투명하고 정밀한 공사비 검증을 수행합니다.',
+      title: '리모델링 공사비 절감(VE)',
+      subtitle: '가치공학(VE) 대안 검토와 도면·수량·계약단가·간접비 정밀 검증을 통해 조합원의 분담금 부담을 낮춥니다.',
+      tag: 'VALUE ENGINEERING & COST REDUCTION',
+      heading: '가치공학(VE)과 정밀 공사비 검증으로 실현하는 합리적 사업비',
+      desc: '기존 건물의 구조·공법 특성을 반영한 VE 대안공법 발굴부터 설계변경 물량, 물가변동(직접공사비), 간접비 적정성 검증 및 협상 자문까지 투명하게 수행합니다.',
       banner: 'images/company_bg.jpg',
       hasPortfolio: true,
-      scopeTitle: '공사비 검증 · 협상 핵심 수행 업무',
+      scopeTitle: '리모델링 공사비 절감(VE) 핵심 수행 업무',
       scopes: [
-        '공사 범위·계약 조건 분석 및 설계도면 정밀 검토',
+        '가치공학(VE) 기반 구조·토목·건축 공종별 대안공법 발굴 및 원가 절감',
+        '과다 철거·보수보강 요인 사전 개선으로 불필요한 공사비 상승 차단',
         '주요 공종 항목별 수량 산출 적정성 체크 및 설계변경 물량 검증',
-        '설계 Spec 확인 및 계약단가를 고려한 적정 금액 검토',
-        '물가변동(건설공사비지수 등) 직접공사비 적용 기준 적정성 검토',
-        '보유 실적 데이터와 최근 계약비율을 종합한 간접비 적정 검증'
+        '설계 Spec 확인, 계약단가 검토 및 물가변동(직접공사비) 적용 기준 검증',
+        '보유 실적 데이터 기반 간접비 적정성 분석 및 도급변경계약 협상 자문'
       ]
     },
     bim: {
-      title: 'BIM 물량산출',
+      title: '리모델링 BIM 물량 산출',
       subtitle: '3D BIM 모델링을 기반으로 건축·구조·설비 공종의 정밀 물량을 산출하고 내역 정합성을 검증합니다.',
       tag: 'BIM QUANTITY TAKE-OFF & VERIFICATION',
-      heading: '3D 모델 기반 정밀 물량산출과 객관적인 내역 검증',
+      heading: '3D 모델 기반 정밀 물량 산출과 객관적인 내역 검증',
       desc: '수량 누락이나 과다 계상을 방지하기 위해 설계도서를 3D BIM으로 구축하여 공종별 정밀 물량을 산출하고, 설계변경 및 VE 검토 시 객관적인 물량 증감 근거를 제공합니다.',
       banner: 'images/hero_03.jpg',
       hasPortfolio: false,
-      scopeTitle: 'BIM 물량산출 핵심 수행 업무',
+      scopeTitle: '리모델링 BIM 물량 산출 핵심 수행 업무',
       scopes: [
-        '건축·구조·토목·MEP 3D BIM 모델 구축 및 공종별 정밀 물량산출',
+        '건축·구조·토목·MEP 3D BIM 모델 구축 및 공종별 정밀 물량 산출',
         '도면과 내역서 간 수량 정합성 교차 검증 및 오차 항목 도출',
         '설계변경·VE 대안 공법 적용에 따른 공종별 물량 증감 비교 분석',
         '증축 신설부와 기존 구조체 접합 구간 간섭(Clash) 사전 검토',
-        '공사비 검증·협상 단계에서 활용 가능한 객관적 수량 근거 자료 작성'
+        '공사비 절감(VE)·협상 단계에서 활용 가능한 객관적 수량 근거 자료 작성'
       ]
     },
     scanning: {
-      title: '3D 스캐닝 현장조사',
-      subtitle: '고정밀 3D 레이저 스캐닝으로 기존 공동주택의 골조·지하공간 현황을 실측하여 현장 오차를 파악합니다.',
-      tag: '3D LASER SCANNING & FIELD SURVEY',
+      title: '리모델링 3D 스캐닝 현황조사',
+      subtitle: '고정밀 3D 레이저 스캐닝으로 기존 공동주택의 골조·지하공간 현황을 실측·조사하여 현장 오차를 파악합니다.',
+      tag: '3D LASER SCANNING & STATUS SURVEY',
       heading: '포인트 클라우드 기반 정밀 실측과 도면·현장 간극 해소',
-      desc: '준공 후 장기간 경과된 노후 아파트의 실제 수직도·슬래브 레벨·보/기둥·지하주차장 현황을 3D 스캐닝으로 취득하여 설계도면과 실제 현장 간의 오차를 사전에 규명합니다.',
+      desc: '준공 후 장기간 경과된 노후 아파트의 실제 수직도·슬래브 레벨·보/기둥·지하주차장 현황을 3D 스캐닝으로 정밀 조사하여 설계도면과 실제 현장 간의 오차를 사전에 규명합니다.',
       banner: 'images/hero_02.jpg',
       hasPortfolio: false,
-      scopeTitle: '3D 스캐닝 현장조사 핵심 수행 업무',
+      scopeTitle: '리모델링 3D 스캐닝 현황조사 핵심 수행 업무',
       scopes: [
-        '고정밀 3D 레이저 스캐닝을 통한 기존 세대·코어·지하주차장 현황 실측',
+        '고정밀 3D 레이저 스캐닝을 통한 기존 세대·코어·지하주차장 현황조사',
         '취득 포인트 클라우드(Point Cloud) 기반 현황 도면·역설계 데이터화',
         '기존 골조 수직도, 슬래브 처짐 및 기둥·벽체 위치 오차 분석',
         '준공도면과 실제 시공 상태 비교를 통한 설계·시공 리스크 사전 파악',
-        '공사계획 수립 및 지하주차장·뜬구조 공법 검토를 위한 기초 실측 자료 제공'
+        '공사계획수립 및 지하주차장·뜬구조 공법 검토를 위한 기초 실측 자료 제공'
       ]
     }
   };
@@ -287,7 +287,7 @@
   const projects = [
     {
       id: 1,
-      primaryLabel: '공사비 검증 · 협상',
+      primaryLabel: '리모델링 공사비 절감(VE)',
       categories: ['cost', 'tm'],
       status: '입주 완료',
       statusClass: 'is-done',
@@ -296,7 +296,7 @@
       scale: '498세대 → 572세대 (일반분양 74세대)',
       period: '2023.05 ~ 2023.11 (2024.10 입주)',
       contractor: '포스코이앤씨',
-      scope: '공사비 검증 및 변경계약 협상 자문',
+      scope: '공사비 검증 및 변경계약 협상 자문 (VE)',
       image: 'images/proj_dunchon_after.jpg',
       gallery: [
         { src: 'images/proj_dunchon_after.jpg', caption: '리모델링 후 — 더샵 둔촌포레 단지 문주' },
@@ -328,7 +328,7 @@
     },
     {
       id: 2,
-      primaryLabel: '기술사업관리(TM) · 수직증축',
+      primaryLabel: '리모델링 기술사업관리',
       categories: ['tm', 'planning'],
       status: '행위허가 완료 · TM 수행 중',
       statusClass: 'is-active',
@@ -368,7 +368,7 @@
     },
     {
       id: 3,
-      primaryLabel: '공사계획수립 · 공법검토',
+      primaryLabel: '리모델링 공사계획수립',
       categories: ['planning', 'tm'],
       status: '리모델링허가 완료',
       statusClass: 'is-done',
@@ -393,7 +393,7 @@
     },
     {
       id: 4,
-      primaryLabel: '공사계획수립 · TM',
+      primaryLabel: '리모델링 공사계획수립',
       categories: ['planning', 'tm'],
       status: '시공사 선정 · TM 수행',
       statusClass: 'is-active',
@@ -417,7 +417,7 @@
     },
     {
       id: 5,
-      primaryLabel: '기술사업관리(TM) · 수직증축 인허가',
+      primaryLabel: '리모델링 기술사업관리',
       categories: ['tm', 'planning'],
       status: '건축심의 준비 중',
       statusClass: 'is-active',
@@ -442,7 +442,7 @@
     },
     {
       id: 6,
-      primaryLabel: '공사계획수립 · 공법검토',
+      primaryLabel: '리모델링 공사계획수립 · VE',
       categories: ['planning', 'cost', 'tm'],
       status: '건축심의 완료',
       statusClass: 'is-done',
@@ -450,7 +450,7 @@
       location: '서울특별시 강서구 염창동',
       scale: '1,317세대 대단지',
       period: '2024.12 ~',
-      scope: '대단지 시공사 선정 기술사업관리, 공사계획수립 및 토목공사비 절감방안',
+      scope: '대단지 시공사 선정 기술사업관리, 공사계획수립 및 토목공사비 절감(VE)',
       image: 'images/proj_yeomchang.jpg',
       gallery: [
         { src: 'images/proj_yeomchang.jpg', caption: '강서구 염창 무학아파트 리모델링 조감도' }
@@ -467,7 +467,7 @@
     },
     {
       id: 7,
-      primaryLabel: '공사비 검증 · TM',
+      primaryLabel: '리모델링 공사비 절감(VE)',
       categories: ['cost', 'tm'],
       status: '공사 중 · TM 수행 중',
       statusClass: 'is-active',
@@ -491,7 +491,7 @@
     },
     {
       id: 8,
-      primaryLabel: '기술사업관리(TM)',
+      primaryLabel: '리모델링 기술사업관리',
       categories: ['tm', 'planning', 'cost'],
       status: '사업계획승인 완료 · TM 수행 중',
       statusClass: 'is-active',
@@ -516,7 +516,7 @@
     },
     {
       id: 9,
-      primaryLabel: '기술사업관리(TM) · 수직증축',
+      primaryLabel: '리모델링 기술사업관리',
       categories: ['tm'],
       status: '사전자문 통과 · TM 수행 중',
       statusClass: 'is-active',
@@ -664,6 +664,7 @@
     function syncBizHash() {
       let hash = window.location.hash.replace('#', '').trim();
       if (hash === 'vertical') hash = 'tm';
+      if (hash === 've') hash = 'cost';
       if (hash && bizCategories[hash]) {
         activeBiz = hash;
       } else {
@@ -909,7 +910,7 @@
       date: '2026-12-10',
       author: '관리자',
       content:
-        '안녕하십니까. 주식회사 리파인티엠(REFINE TM)입니다.\n\n당사의 공동주택 리모델링 기술사업관리(TM), 공사계획수립·공법검토, 공사비 검증·협상, BIM 물량산출, 3D 스캐닝 현장조사 역량과 실제 수행 실적, 리모델링 가이드를 보다 명확하게 전달하고자 공식 홈페이지를 개편하였습니다.\n\n[본사 소재지 안내]\n• 주소 : 서울특별시 강서구 마곡중앙로 59-21 에이스타워2 7층 719호\n• 대표전화 : 010-3899-3847\n\n방문 상담 시 사전에 연락 주시면 원활히 안내해 드리겠습니다. 감사합니다.'
+        '안녕하십니까. 주식회사 리파인티엠(REFINE TM)입니다.\n\n당사의 리모델링 기술사업관리, 리모델링 공사계획수립, 리모델링 공사비 절감(VE), 리모델링 BIM 물량 산출, 리모델링 3D 스캐닝 현황조사 역량과 실제 수행 실적, 리모델링 가이드를 보다 명확하게 전달하고자 공식 홈페이지를 개편하였습니다.\n\n[본사 소재지 안내]\n• 주소 : 서울특별시 강서구 마곡중앙로 59-21 에이스타워2 7층 719호\n• 대표전화 : 010-3899-3847\n\n방문 상담 시 사전에 연락 주시면 원활히 안내해 드리겠습니다. 감사합니다.'
     },
     {
       no: 1,
