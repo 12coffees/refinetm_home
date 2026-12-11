@@ -763,28 +763,32 @@ textarea {
 }
 
 /* ==========================================================================
-   MAIN PAGE: CALL CENTER & CS CENTER 50:50 SPLIT BAND (kyungseok.com style)
+   MAIN PAGE: CALL CENTER & QUICK MENU 50:50 SPLIT BAND (Crimson & Charcoal)
    ========================================================================== */
 .contact-split-band {
   display: grid;
   grid-template-columns: 1fr 1fr;
   width: 100%;
+  border-top: 3px solid var(--brand-charcoal);
 }
 
 .split-panel {
-  padding: 46px 36px;
+  position: relative;
+  padding: 46px 40px;
   color: #ffffff;
   display: flex;
+  align-items: flex-start;
 }
 
 .call-center-panel {
-  background-color: #5d7ba9;
+  background: linear-gradient(135deg, #8e1b24 0%, #6a131a 100%);
   justify-content: flex-end;
 }
 
 .cs-center-panel {
-  background-color: #3a5278;
+  background: linear-gradient(135deg, #383c45 0%, #262930 100%);
   justify-content: flex-start;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .split-inner {
@@ -793,90 +797,172 @@ textarea {
 }
 
 .call-center-panel .split-inner {
-  padding-right: 32px;
+  padding-right: 40px;
 }
 
 .cs-center-panel .split-inner {
-  padding-left: 32px;
+  padding-left: 40px;
+}
+
+.split-heading {
+  margin-bottom: 20px;
+}
+
+.split-eyebrow {
+  display: inline-block;
+  font-family: var(--font-eng);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: rgba(255, 255, 255, 0.68);
+  margin-bottom: 6px;
+}
+
+.cs-center-panel .split-eyebrow {
+  color: #d99ba0;
 }
 
 .split-title {
   font-family: var(--font-eng);
-  font-size: 21px;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.split-title-kor {
+  font-family: var(--font-kor);
+  font-size: 13.5px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.72);
+  letter-spacing: -0.01em;
 }
 
 .call-info-row {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
 }
 
 .call-icon-badge {
-  width: 74px;
-  height: 74px;
-  border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.16);
-  border: 2px solid rgba(255, 255, 255, 0.38);
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.call-icon-badge:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.55);
+  transform: translateY(-2px);
 }
 
 .call-icon-badge svg {
-  width: 32px;
-  height: 32px;
+  width: 29px;
+  height: 29px;
 }
 
 .call-number {
-  display: block;
+  display: inline-block;
   font-family: var(--font-eng);
-  font-size: clamp(26px, 2.6vw, 35px);
-  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(27px, 2.7vw, 37px);
+  font-weight: 800;
   color: #ffffff;
-  line-height: 1.15;
-  margin-bottom: 6px;
+  letter-spacing: 0.03em;
+  line-height: 1.12;
+  margin-bottom: 10px;
+  transition: opacity 0.18s ease;
+}
+
+.call-number:hover {
+  opacity: 0.9;
+}
+
+.call-hours-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.call-hour-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: rgba(26, 12, 14, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 2px;
 }
 
 .call-hours {
-  font-size: 13.5px;
-  color: #dce6f2;
+  font-size: 13px;
+  color: rgba(248, 236, 237, 0.86);
 }
 
 .cs-desc {
   font-size: 14px;
-  color: #cbd5e3;
-  margin-bottom: 22px;
+  color: #c5c9d2;
+  margin-bottom: 20px;
+  word-break: keep-all;
 }
 
 .cs-btn-group {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
+  max-width: 460px;
 }
 
 .cs-outline-btn {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  justify-content: center;
-  min-width: 118px;
-  height: 36px;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  height: 42px;
   padding: 0 16px;
-  border: 2px solid #7589a8;
-  font-family: var(--font-eng);
-  font-size: 12.5px;
-  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
   color: #ffffff;
-  letter-spacing: 0.05em;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cs-outline-btn span {
+  font-family: var(--font-eng);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.cs-outline-btn em {
+  font-style: normal;
+  font-size: 12.5px;
+  color: #c5c9d2;
+  white-space: nowrap;
+  transition: color 0.2s ease;
 }
 
 .cs-outline-btn:hover {
-  border-color: #ffffff;
-  background-color: rgba(255, 255, 255, 0.12);
+  border-color: var(--brand-crimson);
+  background-color: var(--brand-crimson);
+  transform: translateY(-1px);
+}
+
+.cs-outline-btn:hover em {
+  color: #ffffff;
 }
 
 /* ==========================================================================
@@ -2064,9 +2150,18 @@ textarea {
     grid-template-columns: 1fr;
   }
 
+  .split-panel {
+    padding: 40px 24px;
+  }
+
   .call-center-panel,
   .cs-center-panel {
     justify-content: flex-start;
+  }
+
+  .cs-center-panel {
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
 
   .call-center-panel .split-inner,
@@ -2301,9 +2396,32 @@ textarea {
   word-break: keep-all;
 }
 
-/* Home quick menu button wrapping */
-.cs-btn-group {
-  flex-wrap: wrap;
+/* Footer link hover aligned with brand crimson */
+.site-footer address a:hover {
+  color: var(--brand-crimson);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 560px) {
+  .call-info-row {
+    gap: 16px;
+  }
+
+  .call-icon-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+  }
+
+  .call-icon-badge svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .cs-btn-group {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* About: Overview enhancements */
