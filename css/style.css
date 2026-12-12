@@ -317,6 +317,7 @@ textarea {
 
 .mobile-drawer-header img {
   height: 36px;
+  width: auto;
 }
 
 .mobile-close-btn {
@@ -664,11 +665,15 @@ textarea {
    ========================================================================== */
 .our-company-band {
   position: relative;
-  background-image: url('../images/company_bg.jpg');
+  background-color: #ebeef2;
   background-size: cover;
   background-position: center;
   padding: 68px 0;
   border-top: 1px solid var(--border-light);
+}
+
+.our-company-band.is-bg-loaded {
+  background-image: url('../images/company_bg.webp');
 }
 
 .company-band-overlay {
@@ -2576,6 +2581,8 @@ textarea {
 
 .ceo-brand-card .ceo-card-logo {
   max-width: 132px;
+  width: 100%;
+  height: auto;
   margin: 0 auto 18px;
 }
 
@@ -3381,6 +3388,9 @@ textarea {
 }
 
 .types-diagram-box img {
+  width: 100%;
+  max-width: 275px;
+  height: auto;
   margin: 0 auto 10px;
 }
 

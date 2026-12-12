@@ -81,8 +81,19 @@
     let currentIndex = 0;
     let timerId = null;
 
+    function ensureSlideBg(slide) {
+      if (!slide) return;
+      const bg = slide.getAttribute('data-bg');
+      if (bg) {
+        slide.style.backgroundImage = "url('" + bg + "')";
+        slide.removeAttribute('data-bg');
+      }
+    }
+
     function goToSlide(idx) {
       currentIndex = (idx + slides.length) % slides.length;
+      ensureSlideBg(slides[currentIndex]);
+      ensureSlideBg(slides[(currentIndex + 1) % slides.length]);
       slides.forEach(function (slide, i) {
         slide.classList.toggle('is-active', i === currentIndex);
       });
@@ -126,7 +137,32 @@
       });
     }
 
+    window.addEventListener('load', function () {
+      slides.forEach(ensureSlideBg);
+    });
+
     startAutoPlay();
+  }
+
+  /* Deferred background image loading for Our Company band */
+  const companyBand = document.querySelector('.our-company-band');
+  if (companyBand) {
+    if ('IntersectionObserver' in window) {
+      const bgObserver = new IntersectionObserver(
+        function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              companyBand.classList.add('is-bg-loaded');
+              observer.unobserve(companyBand);
+            }
+          });
+        },
+        { rootMargin: '400px 0px' }
+      );
+      bgObserver.observe(companyBand);
+    } else {
+      companyBand.classList.add('is-bg-loaded');
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -185,7 +221,7 @@
       tag: 'REMODELING TECHNOLOGY MANAGEMENT',
       heading: '조합원의 권익을 최우선으로 하는 5대 주요 사업 분야',
       desc: '리모델링 기술사업관리, 공사계획수립, 공사비 절감(VE)과 BIM 물량 산출, 3D 스캐닝 현황조사를 통해 사업 초기부터 착공·준공까지 리스크를 선제적으로 해소합니다.',
-      banner: 'images/hero_01.jpg',
+      banner: 'images/hero_01.webp',
       hasPortfolio: true,
       scopeTitle: '5대 주요 사업 분야',
       scopes: [
@@ -202,7 +238,7 @@
       tag: 'TECHNICAL MANAGEMENT & PERMITTING',
       heading: '수직증축·인허가부터 착공까지 책임지는 독립 기술 파트너',
       desc: '설계자·시공자와 독립된 위치에서 기존 준공도면 검토, 서울시 사전자문·건축심의·전문기관 1·2차 안전성검토 대응, 기존 파일 성능확인 및 전 과정 기술 의사결정을 지원합니다.',
-      banner: 'images/hero_01.jpg',
+      banner: 'images/hero_01.webp',
       hasPortfolio: true,
       scopeTitle: '리모델링 기술사업관리 핵심 수행 업무',
       scopes: [
@@ -219,7 +255,7 @@
       tag: 'CONSTRUCTION PLANNING & METHOD REVIEW',
       heading: '설계도면과 현장의 간극을 줄이는 실전 시공계획',
       desc: '지하주차장 뜬구조, 흙막이 공법, 고난도 일체구조 및 암반지형 검토를 통해 착공 이후 공법 변경과 공기 지연을 사전에 예방합니다.',
-      banner: 'images/proj_banpo.jpg',
+      banner: 'images/proj_banpo.webp',
       hasPortfolio: true,
       scopeTitle: '리모델링 공사계획수립 핵심 수행 업무',
       scopes: [
@@ -236,7 +272,7 @@
       tag: 'VALUE ENGINEERING & COST REDUCTION',
       heading: '가치공학(VE)과 정밀 공사비 검증으로 실현하는 합리적 사업비',
       desc: '기존 건물의 구조·공법 특성을 반영한 VE 대안공법 발굴부터 설계변경 물량, 물가변동(직접공사비), 간접비 적정성 검증 및 협상 자문까지 투명하게 수행합니다.',
-      banner: 'images/company_bg.jpg',
+      banner: 'images/company_bg.webp',
       hasPortfolio: true,
       scopeTitle: '리모델링 공사비 절감(VE) 핵심 수행 업무',
       scopes: [
@@ -253,7 +289,7 @@
       tag: 'BIM QUANTITY TAKE-OFF & VERIFICATION',
       heading: '3D 모델 기반 정밀 물량 산출과 객관적인 내역 검증',
       desc: '수량 누락이나 과다 계상을 방지하기 위해 설계도서를 3D BIM으로 구축하여 공종별 정밀 물량을 산출하고, 설계변경 및 VE 검토 시 객관적인 물량 증감 근거를 제공합니다.',
-      banner: 'images/hero_03.jpg',
+      banner: 'images/hero_03.webp',
       hasPortfolio: false,
       scopeTitle: '리모델링 BIM 물량 산출 핵심 수행 업무',
       scopes: [
@@ -270,7 +306,7 @@
       tag: '3D LASER SCANNING & STATUS SURVEY',
       heading: '포인트 클라우드 기반 정밀 실측과 도면·현장 간극 해소',
       desc: '준공 후 장기간 경과된 노후 아파트의 실제 수직도·슬래브 레벨·보/기둥·지하주차장 현황을 3D 스캐닝으로 정밀 조사하여 설계도면과 실제 현장 간의 오차를 사전에 규명합니다.',
-      banner: 'images/hero_02.jpg',
+      banner: 'images/hero_02.webp',
       hasPortfolio: false,
       scopeTitle: '리모델링 3D 스캐닝 현황조사 핵심 수행 업무',
       scopes: [
@@ -297,11 +333,11 @@
       period: '2023.05 ~ 2023.11 (2024.10 입주)',
       contractor: '포스코이앤씨',
       scope: '공사비 검증 및 변경계약 협상 자문 (VE)',
-      image: 'images/proj_dunchon_after.jpg',
+      image: 'images/proj_dunchon_after.webp',
       gallery: [
-        { src: 'images/proj_dunchon_after.jpg', caption: '리모델링 후 — 더샵 둔촌포레 단지 문주' },
-        { src: 'images/proj_dunchon_garden.jpg', caption: '리모델링 후 — 단지 조경 및 커뮤니티' },
-        { src: 'images/proj_dunchon_before.jpg', caption: '리모델링 전 — 기존 둔촌 현대1차 전경' }
+        { src: 'images/proj_dunchon_after.webp', caption: '리모델링 후 — 더샵 둔촌포레 단지 문주' },
+        { src: 'images/proj_dunchon_garden.webp', caption: '리모델링 후 — 단지 조경 및 커뮤니티' },
+        { src: 'images/proj_dunchon_before.webp', caption: '리모델링 전 — 기존 둔촌 현대1차 전경' }
       ],
       bullets: [
         '시공사 : 포스코이앤씨 (2024년 10월 입주 완료)',
@@ -337,11 +373,11 @@
       scale: '120세대 → 138세대 (일반분양 18세대) · 3개층 수직증축',
       period: '2023.11 ~ 수행 중',
       scope: '리모델링 기술사업관리(TM), 수직증축·공법 결정, 하부 통로 뜬구조',
-      image: 'images/proj_daechi.jpg',
+      image: 'images/proj_daechi.webp',
       gallery: [
-        { src: 'images/proj_daechi.jpg', caption: '대치 현대1차 리모델링 조감도' },
-        { src: 'images/proj_daechi_test.jpg', caption: '기존 파일 성능 확인 시험 계측' },
-        { src: 'images/proj_daechi_report.jpg', caption: '유관부서 기술 검토내용 회신 보고서' }
+        { src: 'images/proj_daechi.webp', caption: '대치 현대1차 리모델링 조감도' },
+        { src: 'images/proj_daechi_test.webp', caption: '기존 파일 성능 확인 시험 계측' },
+        { src: 'images/proj_daechi_report.webp', caption: '유관부서 기술 검토내용 회신 보고서' }
       ],
       bullets: [
         '진행단계 : 행위허가 완료 (국내 최초 파일기초 2차 안전성검토 통과)',
@@ -377,9 +413,9 @@
       scale: '200세대 → 229세대 (29세대 증가)',
       period: '2023.05 ~',
       scope: '지하주차장 뜬구조 검토, 1·2차 공사계획 수립 및 기술사업관리',
-      image: 'images/proj_banpo.jpg',
+      image: 'images/proj_banpo.webp',
       gallery: [
-        { src: 'images/proj_banpo.jpg', caption: '서초구 반포 푸르지오 리모델링 조감도' }
+        { src: 'images/proj_banpo.webp', caption: '서초구 반포 푸르지오 리모델링 조감도' }
       ],
       bullets: [
         '진행단계 : 리모델링허가 완료',
@@ -402,9 +438,9 @@
       scale: '237세대 → 266세대 (29세대 증가)',
       period: '2023.05 ~ 11 (공사계획 수립) · TM 수행',
       scope: '사전 공사·공정계획 수립 및 조합 기술사업관리',
-      image: 'images/proj_sangnok.jpg',
+      image: 'images/proj_sangnok.webp',
       gallery: [
-        { src: 'images/proj_sangnok.jpg', caption: '광진구 상록타워 리모델링 조감도' }
+        { src: 'images/proj_sangnok.webp', caption: '광진구 상록타워 리모델링 조감도' }
       ],
       bullets: [
         '진행단계 : 조합설립 후 시공사 선정 완료',
@@ -426,9 +462,9 @@
       scale: '수평증축 → 수직증축 전환 추진',
       period: '2024.02 ~',
       scope: '수직증축 리모델링 인허가 기술지원 및 공사계획 수립',
-      image: 'images/proj_maehwa.jpg',
+      image: 'images/proj_maehwa.webp',
       gallery: [
-        { src: 'images/proj_maehwa.jpg', caption: '분당 매화마을 2단지 리모델링 조감도' }
+        { src: 'images/proj_maehwa.webp', caption: '분당 매화마을 2단지 리모델링 조감도' }
       ],
       bullets: [
         '진행단계 : 건축심의 준비 중',
@@ -451,9 +487,9 @@
       scale: '1,317세대 대단지',
       period: '2024.12 ~',
       scope: '대단지 시공사 선정 기술사업관리, 공사계획수립 및 토목공사비 절감(VE)',
-      image: 'images/proj_yeomchang.jpg',
+      image: 'images/proj_yeomchang.webp',
       gallery: [
-        { src: 'images/proj_yeomchang.jpg', caption: '강서구 염창 무학아파트 리모델링 조감도' }
+        { src: 'images/proj_yeomchang.webp', caption: '강서구 염창 무학아파트 리모델링 조감도' }
       ],
       bullets: [
         '진행단계 : 건축심의 완료',
@@ -476,9 +512,9 @@
       scale: '653세대 → 750세대 (97세대 증가)',
       period: '2024.10 ~ 수행 중',
       scope: '리모델링 기술사업관리(TM) 및 공사비 적정성 검토·협상 자문',
-      image: 'images/proj_ichon.jpg',
+      image: 'images/proj_ichon.webp',
       gallery: [
-        { src: 'images/proj_ichon.jpg', caption: '용산구 이촌동 현대아파트 리모델링 조감도' }
+        { src: 'images/proj_ichon.webp', caption: '용산구 이촌동 현대아파트 리모델링 조감도' }
       ],
       bullets: [
         '진행단계 : 현재 공사 진행 중',
@@ -500,9 +536,9 @@
       scale: '612세대 → 687세대 (75세대 증가)',
       period: '2025.04 ~ 수행 중 (2026.01 설계변경 공사비 산출)',
       scope: '이주·착공 기술사업관리, 사전 공사계획 수립, 설계변경 공사비 산출용역',
-      image: 'images/proj_suji.jpg',
+      image: 'images/proj_suji.webp',
       gallery: [
-        { src: 'images/proj_suji.jpg', caption: '용인 수지 동부아파트 리모델링 조감도' }
+        { src: 'images/proj_suji.webp', caption: '용인 수지 동부아파트 리모델링 조감도' }
       ],
       bullets: [
         '진행단계 : 사업계획승인 완료',
@@ -525,9 +561,9 @@
       scale: '448세대 → 485세대 (37세대 증가)',
       period: '수행 중',
       scope: '수직증축 및 리모델링 기술사업관리(TM)',
-      image: 'images/proj_baejae.jpg',
+      image: 'images/proj_baejae.webp',
       gallery: [
-        { src: 'images/proj_baejae.jpg', caption: '강동구 고덕동 배재현대아파트 리모델링 조감도' }
+        { src: 'images/proj_baejae.webp', caption: '강동구 고덕동 배재현대아파트 리모델링 조감도' }
       ],
       bullets: [
         '시공사 : 대우건설(주)',
@@ -631,7 +667,8 @@
       }
 
       portfolioGrid.innerHTML = filtered
-        .map(function (item) {
+        .map(function (item, idx) {
+          var lazyAttr = idx >= 2 ? ' loading="lazy"' : '';
           return (
             '<article class="project-item">' +
             '  <div class="project-header-row">' +
@@ -641,7 +678,7 @@
             '  <h3 class="project-title">' + item.title + '</h3>' +
             '  <div class="project-card-body">' +
             '    <div class="project-thumb">' +
-            '      <img src="' + item.image + '" alt="' + item.title + '" />' +
+            '      <img src="' + item.image + '" alt="' + item.title + '"' + lazyAttr + ' decoding="async" />' +
             '    </div>' +
             '    <div>' +
             '      <table class="project-meta-table">' +
@@ -761,7 +798,7 @@
             .map(function (g, idx) {
               return (
                 '<button type="button" class="' + (idx === 0 ? 'is-active' : '') + '" data-g-idx="' + idx + '" aria-label="' + g.caption + '">' +
-                '  <img src="' + g.src + '" alt="' + g.caption + '" />' +
+                '  <img src="' + g.src + '" alt="' + g.caption + '" loading="lazy" decoding="async" />' +
                 '</button>'
               );
             })
@@ -873,7 +910,7 @@
       title: '“분담금 2억 아꼈다”…공사비 인상에도 웃는 리모델링 단지',
       summary:
         '더샵 둔촌포레(둔촌 현대1차) 리모델링 공사비가 3.3㎡당 668만 원 수준으로 확정되었습니다. 시공사 요구 증액안(3.3㎡당 810만 원)을 정밀 검토·협상하여 조합원 부담을 크게 낮춘 사례로 소개되었습니다.',
-      image: 'images/proj_dunchon_after.jpg',
+      image: 'images/proj_dunchon_after.webp',
       content:
         '[아시아경제 2024.03.14 보도 요약]\n\n최근 주택 정비사업의 공사비 인상으로 인한 분쟁이 곳곳에서 발생하는 가운데, 일반분양분을 낀 리모델링 사업이 합리적 대안으로 주목받았습니다.\n\n더샵 둔촌포레(서울 강동구 둔촌 현대1차) 리모델링 사업의 공사비는 당초 3.3㎡당 518만 원(본계약 1,550억 원)에서 시공사가 3.3㎡당 810만 원(908억 원 증액)을 요청했으나, (주)리파인티엠의 공사비 검증 및 변경계약 기술사업관리 용역(2023.05~11)을 거쳐 최종 496억 원 증액, 3.3㎡당 668만 원 수준으로 협상을 완료했습니다.\n\n• 2023년 12월 9일 : 권리변동 변경총회 통과\n• 2024년 1월 : 공사도급 변경계약 체결\n• 2024년 10월 : 입주 완료'
     },
@@ -885,7 +922,7 @@
       title: '“리모델링 관건은 지하주차장 확대, 현장·설계 안목 갖춘 전문가 찾아야”',
       summary:
         '현대산업개발 리모델링팀장 출신 이근우 대표가 말하는 리모델링 기술컨설팅의 필요성, 설계도면과 현장의 간극을 줄이는 사전 공사계획서, 그리고 직접공사비 중심의 공사비 검증 사례.',
-      image: 'images/ceo_interview.jpg',
+      image: 'images/ceo_interview.webp',
       content:
         '[하우징헤럴드 = 김병조 기자]\n\n현대산업개발 리모델링팀장 출신 대표가 창업한 리모델링 기술컨설팅 기업 ‘리파인TM’이 컨설팅 시장에 깊숙이 뿌리내리고 있다. 이근우 대표는 “아파트 리모델링사업의 성공 관건은 초기 사업기획과 지하주차장 확대를 얼마나 원만히 해결하느냐에 있다”며 “검증된 전문가로부터 설계도면에 대한 사전 컨설팅을 통해 공기 및 비용 절감을 진행하는 것이 필요하다”고 강조했다.\n\nQ. 리모델링 기술컨설팅이 필요한 이유는 무엇인가?\n30여 년간 현대산업개발에서 재직한 공사현장 및 기술영업직 경험을 살려 아파트 리모델링 사업기획, 수직증축 리모델링 인허가, 지하주차장 확대기술 컨설팅을 수행하고 있다. 많은 조합원이 리모델링을 ‘유사 인테리어’로 생각하지만 이는 극히 일부다. 리모델링의 핵심은 지하주차장 확대와 기존 아파트 구조물의 안정적 구조 확보다.\n\nQ. 성공적인 리모델링을 위해 조합은 사전에 어떤 준비를 해야 하나?\n시공성을 감안한 설계를 마련해 설계도면과 현장의 간극을 최소화해야 한다. 예컨대 설계도면에 CIP 흙막이 공법으로 명시돼 있어도 대지경계선이 협소해 장비 반입이 불가능한 경우가 적지 않다. 벽체 하나가 밀리면 지하주차장, 램프, 건물 벽체가 연달아 영향을 받아 대대적 설계변경과 비용 증가로 이어진다.\n\nQ. 공사계획서와 컨트롤타워가 중요한 이유는?\n조합원 이주 후 착공에 들어가면 시간과의 싸움이다. 시간을 늘리는 변수를 최소화하려면 공사현장 경험과 설계도면 검토 역량을 모두 갖춘 전문가가 공사기획서 작성과 공정 조정을 맡아야 한다.\n\nQ. 공사비 절감 검토 사례를 소개한다면?\n서울 강동구 리모델링조합의 공사비 증액 검토에서, 원자재 상승에 따른 건설공사비지수는 전체 공사비(‘직접공사비+금융비용+이윤’)가 아니라 직접공사비 항목에만 적용해야 함을 바로잡아 3.3㎡당 668만 원으로 합리적 확정을 이끌었다.\n\n출처 : 하우징헤럴드 (www.housingherald.co.kr)'
     },
@@ -897,7 +934,7 @@
       title: '“말뚝 박아 세운 아파트도 수직증축, 이제야 리모델링 시장 제자리 찾았죠”',
       summary:
         '국내 아파트의 90% 이상을 차지하는 파일(말뚝)기초 아파트에서 최초로 대치 현대1차 수직증축 2차 안전성검토 통과를 이끈 의미와 바람직한 리모델링 방향(적정 내력벽 철거)에 대한 인터뷰.',
-      image: 'images/ceo_profile.jpg',
+      image: 'images/ceo_profile.webp',
       content:
         '[하우징헤럴드 = 김병조 기자]\n\n파일기초(말뚝기초) 아파트에 대해서도 수직증축이 가능해졌다. 대치 현대1차 리모델링 현장의 수직증축을 이끌어 국토안전관리원으로부터 2차 안전성검토 통과 결론을 받아냈기 때문이다. 이 과정에서 지하주차장 2층을 철거 없이 지하 3층으로 확대하는 ‘뜬구조 공법’과 주동 엘리베이터 직결 노하우도 함께 쌓아왔다.\n\nQ. 대치 현대1차 수직증축 2차 안전성검토 통과의 의미는?\n말뚝(파일) 기초를 가진 아파트가 수직증축을 하더라도 구조적으로 안전하다는 것을 업계 최초로 국가기관인 국토안전관리원으로부터 구체적 데이터로 증명받은 것이다. 제도만 명문화돼 있던 파일기초 수직증축의 현실 적용 길을 열었다.\n\nQ. 지반기초와 파일기초 아파트의 차이는?\n암반이 건물 바로 아래에서 떠받치는 지반기초와 달리, 일반 흙 지반 위에 지어진 국내 대부분(90% 이상) 아파트는 말뚝(파일)을 암반까지 박아 침하를 막는 파일기초 방식이다. 수직증축 시에는 기존 파일과 보강 파일의 하중 분담 능력을 데이터로 검증하는 것이 핵심이므로, 단지별 기존 기초 상태 점검이 필수적이다.\n\nQ. 바람직한 리모델링 방향은 어떠해야 한다고 보나?\n내력벽 철거 비중이 과도하게 높아지면 안 된다. 기존 내력벽을 50% 이상 철거하면 보수·보강량이 늘어 공사비가 크게 상승한다. 적정 철거량은 30% 수준으로, 리모델링의 본질을 지켜 철거량을 줄이면 보수·보강과 공사비도 함께 절감된다.\n\n출처 : 하우징헤럴드 (www.housingherald.co.kr)'
     }
@@ -972,7 +1009,7 @@
         return (
           '<article class="press-card">' +
           '  <div class="press-thumb">' +
-          '    <img src="' + art.image + '" alt="' + art.title + '" />' +
+          '    <img src="' + art.image + '" alt="' + art.title + '" loading="lazy" decoding="async" />' +
           '  </div>' +
           '  <div class="press-body">' +
           '    <div class="press-meta">' +
